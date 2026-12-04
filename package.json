@@ -43,7 +43,6 @@
     "ajv": "^8.20.0",
     "eslint": "^9.39.5",
     "eslint-plugin-react": "^7.37.5",
-    "gatsby-plugin-webpack-bundle-analyser-v2": "^1.1.32",
     "globals": "^17.14.0"
   },
   "overrides": {
@@ -57,7 +56,8 @@
     "sharp": "^0.35.3",
     "qs": "^6.17.1",
     "cssnano": "^9.1.2",
-    "query-string": "^10.0.0"
+    "query-string": "^10.0.0",
+    "ws": "^8.23.1"
   },
   "repository": {
     "type": "git",

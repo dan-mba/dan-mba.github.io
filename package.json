@@ -43,7 +43,7 @@
     "ajv": "^8.21.0",
     "eslint": "^9.39.5",
     "eslint-plugin-react": "^7.37.5",
-    "globals": "^17.14.0"
+    "globals": "^17.15.1"
   },
   "overrides": {
     "css-minimizer-webpack-plugin": "^8.0.0",
